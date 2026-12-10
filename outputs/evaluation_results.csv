@@ -1,0 +1,5 @@
+hypothesis,test,n,statistic,p,supported
+H1,"Mann-Whitney, levels 1-3 vs 4, root cosine",21 vs 83,"U = 1743, AUC = 1.00",< .001,True
+H2,"Mann-Whitney, levels 1-2 vs 3, twin rate",6 vs 15,"U = 90, AUC = 1.00",< .001,True
+H2 (family check),weakest pair per family vs level 3,2 vs 15,"U = 30, AUC = 1.00",.007,True
+H3,"Spearman, twin rate vs closeness",104,rho = 0.68; means fall at every step: True,< .001,True

@@ -1,0 +1,106 @@
+a,b,level,relationship,book_a,book_b
+0,1,3,"same topic, independent",Algorithms (Erickson),An Open Guide to Data Structures and Algorithms
+0,2,4,unrelated topic,Algorithms (Erickson),Computer Organization and Assembly Language Programming
+0,3,4,unrelated topic,Algorithms (Erickson),Foundations of Information Systems
+0,4,4,unrelated topic,Algorithms (Erickson),Introduction to Computer Programming with Python (Wang)
+0,5,4,unrelated topic,Algorithms (Erickson),Pro Git
+0,6,4,unrelated topic,Algorithms (Erickson),Python for Everybody
+0,7,4,unrelated topic,Algorithms (Erickson),A Byte of Python
+0,8,4,unrelated topic,Algorithms (Erickson),Git Internals
+0,9,3,"same topic, independent",Algorithms (Erickson),Open Data Structures (C++)
+0,10,3,"same topic, independent",Algorithms (Erickson),Open Data Structures (Java)
+0,11,3,"same topic, independent",Algorithms (Erickson),"Open Data Structures (pseudocode, presumed)"
+0,12,4,unrelated topic,Algorithms (Erickson),Think Python 1st edition
+0,13,4,unrelated topic,Algorithms (Erickson),Think Python 2nd edition
+0,14,4,unrelated topic,Algorithms (Erickson),x86-64 Assembly Language Programming with Ubuntu
+1,2,4,unrelated topic,An Open Guide to Data Structures and Algorithms,Computer Organization and Assembly Language Programming
+1,3,4,unrelated topic,An Open Guide to Data Structures and Algorithms,Foundations of Information Systems
+1,4,4,unrelated topic,An Open Guide to Data Structures and Algorithms,Introduction to Computer Programming with Python (Wang)
+1,5,4,unrelated topic,An Open Guide to Data Structures and Algorithms,Pro Git
+1,6,4,unrelated topic,An Open Guide to Data Structures and Algorithms,Python for Everybody
+1,7,4,unrelated topic,An Open Guide to Data Structures and Algorithms,A Byte of Python
+1,8,4,unrelated topic,An Open Guide to Data Structures and Algorithms,Git Internals
+1,9,3,"same topic, independent",An Open Guide to Data Structures and Algorithms,Open Data Structures (C++)
+1,10,3,"same topic, independent",An Open Guide to Data Structures and Algorithms,Open Data Structures (Java)
+1,11,3,"same topic, independent",An Open Guide to Data Structures and Algorithms,"Open Data Structures (pseudocode, presumed)"
+1,12,4,unrelated topic,An Open Guide to Data Structures and Algorithms,Think Python 1st edition
+1,13,4,unrelated topic,An Open Guide to Data Structures and Algorithms,Think Python 2nd edition
+1,14,4,unrelated topic,An Open Guide to Data Structures and Algorithms,x86-64 Assembly Language Programming with Ubuntu
+2,3,4,unrelated topic,Computer Organization and Assembly Language Programming,Foundations of Information Systems
+2,4,4,unrelated topic,Computer Organization and Assembly Language Programming,Introduction to Computer Programming with Python (Wang)
+2,5,4,unrelated topic,Computer Organization and Assembly Language Programming,Pro Git
+2,6,4,unrelated topic,Computer Organization and Assembly Language Programming,Python for Everybody
+2,7,4,unrelated topic,Computer Organization and Assembly Language Programming,A Byte of Python
+2,8,4,unrelated topic,Computer Organization and Assembly Language Programming,Git Internals
+2,9,4,unrelated topic,Computer Organization and Assembly Language Programming,Open Data Structures (C++)
+2,10,4,unrelated topic,Computer Organization and Assembly Language Programming,Open Data Structures (Java)
+2,11,4,unrelated topic,Computer Organization and Assembly Language Programming,"Open Data Structures (pseudocode, presumed)"
+2,12,4,unrelated topic,Computer Organization and Assembly Language Programming,Think Python 1st edition
+2,13,4,unrelated topic,Computer Organization and Assembly Language Programming,Think Python 2nd edition
+2,14,3,"same topic, independent",Computer Organization and Assembly Language Programming,x86-64 Assembly Language Programming with Ubuntu
+3,4,4,unrelated topic,Foundations of Information Systems,Introduction to Computer Programming with Python (Wang)
+3,5,4,unrelated topic,Foundations of Information Systems,Pro Git
+3,6,4,unrelated topic,Foundations of Information Systems,Python for Everybody
+3,7,4,unrelated topic,Foundations of Information Systems,A Byte of Python
+3,8,4,unrelated topic,Foundations of Information Systems,Git Internals
+3,9,4,unrelated topic,Foundations of Information Systems,Open Data Structures (C++)
+3,10,4,unrelated topic,Foundations of Information Systems,Open Data Structures (Java)
+3,11,4,unrelated topic,Foundations of Information Systems,"Open Data Structures (pseudocode, presumed)"
+3,12,4,unrelated topic,Foundations of Information Systems,Think Python 1st edition
+3,13,4,unrelated topic,Foundations of Information Systems,Think Python 2nd edition
+3,14,4,unrelated topic,Foundations of Information Systems,x86-64 Assembly Language Programming with Ubuntu
+4,5,4,unrelated topic,Introduction to Computer Programming with Python (Wang),Pro Git
+4,6,3,"same topic, independent",Introduction to Computer Programming with Python (Wang),Python for Everybody
+4,7,3,"same topic, independent",Introduction to Computer Programming with Python (Wang),A Byte of Python
+4,8,4,unrelated topic,Introduction to Computer Programming with Python (Wang),Git Internals
+4,9,4,unrelated topic,Introduction to Computer Programming with Python (Wang),Open Data Structures (C++)
+4,10,4,unrelated topic,Introduction to Computer Programming with Python (Wang),Open Data Structures (Java)
+4,11,4,unrelated topic,Introduction to Computer Programming with Python (Wang),"Open Data Structures (pseudocode, presumed)"
+4,12,3,"same topic, independent",Introduction to Computer Programming with Python (Wang),Think Python 1st edition
+4,13,3,"same topic, independent",Introduction to Computer Programming with Python (Wang),Think Python 2nd edition
+4,14,4,unrelated topic,Introduction to Computer Programming with Python (Wang),x86-64 Assembly Language Programming with Ubuntu
+5,6,4,unrelated topic,Pro Git,Python for Everybody
+5,7,4,unrelated topic,Pro Git,A Byte of Python
+5,8,unknown,"same author, derivation not confirmed",Pro Git,Git Internals
+5,9,4,unrelated topic,Pro Git,Open Data Structures (C++)
+5,10,4,unrelated topic,Pro Git,Open Data Structures (Java)
+5,11,4,unrelated topic,Pro Git,"Open Data Structures (pseudocode, presumed)"
+5,12,4,unrelated topic,Pro Git,Think Python 1st edition
+5,13,4,unrelated topic,Pro Git,Think Python 2nd edition
+5,14,4,unrelated topic,Pro Git,x86-64 Assembly Language Programming with Ubuntu
+6,7,3,"same topic, independent",Python for Everybody,A Byte of Python
+6,8,4,unrelated topic,Python for Everybody,Git Internals
+6,9,4,unrelated topic,Python for Everybody,Open Data Structures (C++)
+6,10,4,unrelated topic,Python for Everybody,Open Data Structures (Java)
+6,11,4,unrelated topic,Python for Everybody,"Open Data Structures (pseudocode, presumed)"
+6,12,2,adaptation acknowledged by author,Python for Everybody,Think Python 1st edition
+6,13,2,adaptation acknowledged by author,Python for Everybody,Think Python 2nd edition
+6,14,4,unrelated topic,Python for Everybody,x86-64 Assembly Language Programming with Ubuntu
+7,8,4,unrelated topic,A Byte of Python,Git Internals
+7,9,4,unrelated topic,A Byte of Python,Open Data Structures (C++)
+7,10,4,unrelated topic,A Byte of Python,Open Data Structures (Java)
+7,11,4,unrelated topic,A Byte of Python,"Open Data Structures (pseudocode, presumed)"
+7,12,3,"same topic, independent",A Byte of Python,Think Python 1st edition
+7,13,3,"same topic, independent",A Byte of Python,Think Python 2nd edition
+7,14,4,unrelated topic,A Byte of Python,x86-64 Assembly Language Programming with Ubuntu
+8,9,4,unrelated topic,Git Internals,Open Data Structures (C++)
+8,10,4,unrelated topic,Git Internals,Open Data Structures (Java)
+8,11,4,unrelated topic,Git Internals,"Open Data Structures (pseudocode, presumed)"
+8,12,4,unrelated topic,Git Internals,Think Python 1st edition
+8,13,4,unrelated topic,Git Internals,Think Python 2nd edition
+8,14,4,unrelated topic,Git Internals,x86-64 Assembly Language Programming with Ubuntu
+9,10,1,new edition or other version,Open Data Structures (C++),Open Data Structures (Java)
+9,11,1,new edition or other version,Open Data Structures (C++),"Open Data Structures (pseudocode, presumed)"
+9,12,4,unrelated topic,Open Data Structures (C++),Think Python 1st edition
+9,13,4,unrelated topic,Open Data Structures (C++),Think Python 2nd edition
+9,14,4,unrelated topic,Open Data Structures (C++),x86-64 Assembly Language Programming with Ubuntu
+10,11,1,new edition or other version,Open Data Structures (Java),"Open Data Structures (pseudocode, presumed)"
+10,12,4,unrelated topic,Open Data Structures (Java),Think Python 1st edition
+10,13,4,unrelated topic,Open Data Structures (Java),Think Python 2nd edition
+10,14,4,unrelated topic,Open Data Structures (Java),x86-64 Assembly Language Programming with Ubuntu
+11,12,4,unrelated topic,"Open Data Structures (pseudocode, presumed)",Think Python 1st edition
+11,13,4,unrelated topic,"Open Data Structures (pseudocode, presumed)",Think Python 2nd edition
+11,14,4,unrelated topic,"Open Data Structures (pseudocode, presumed)",x86-64 Assembly Language Programming with Ubuntu
+12,13,1,new edition or other version,Think Python 1st edition,Think Python 2nd edition
+12,14,4,unrelated topic,Think Python 1st edition,x86-64 Assembly Language Programming with Ubuntu
+13,14,4,unrelated topic,Think Python 2nd edition,x86-64 Assembly Language Programming with Ubuntu

@@ -1,0 +1,15 @@
+{
+  "pairs": 105,
+  "passage_searches": 365512,
+  "minutes_this_run": 13.37,
+  "mean_seconds_per_pair_this_run": 7.64,
+  "thresholds": {
+    "MIN_PASSAGE_CHARS": 80,
+    "TWIN_COSINE": 0.85,
+    "COPY_SHARE": 0.5,
+    "REWORDED_MAX_SHARE": 0.2,
+    "VERDICT_SHARED": 0.1,
+    "VERDICT_EDITION": 0.5
+  },
+  "search_mode": "search_clause"
+}

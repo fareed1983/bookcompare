@@ -1,0 +1,14 @@
+docling
+pymupdf
+langchain-openai
+neo4j
+jupyterlab
+streamlit
+pandas
+numpy
+scipy
+matplotlib
+python-dotenv
+pytest
+ipywidgets
+
